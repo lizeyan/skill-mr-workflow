@@ -1,0 +1,4 @@
+interface:
+  display_name: "MR Workflow"
+  short_description: "Write visual MR descriptions and run isolated auto-reviews"
+  default_prompt: "Use $mr-workflow to draft or update the MR description with diagrams and run a fresh automated code review."
